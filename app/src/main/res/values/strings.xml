@@ -1,0 +1,265 @@
+<resources>
+    <string name="app_name">FrameSafe</string>
+
+    <!-- Top bar & navigation -->
+    <string name="action_pick_media">Pick Media</string>
+    <string name="action_use_sample">Sample</string>
+    <string name="action_share">Share</string>
+    <string name="action_dismiss">Dismiss</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_watch_ad">Watch Ad</string>
+    <string name="action_watch_ad_export">Watch Ad &amp; Export</string>
+    <string name="action_compare_raw">Before</string>
+    <string name="action_show_guides">After</string>
+
+    <!-- Content descriptions -->
+    <string name="cd_pick_media">Pick a 9:16 photo or video from gallery</string>
+    <string name="cd_privacy_settings">Open privacy and ad preferences</string>
+    <string name="cd_sample_preview">Built-in 9:16 creator studio sample preview</string>
+    <string name="cd_selected_image">Selected photo preview</string>
+    <string name="cd_play_video">Play video</string>
+    <string name="cd_pause_video">Pause video</string>
+    <string name="cd_mute_video">Mute video</string>
+    <string name="cd_unmute_video">Unmute video</string>
+    <string name="cd_jump_start">Jump to first frame 00:00</string>
+    <string name="cd_hide_guides">Hide guides to compare clean frame</string>
+    <string name="cd_show_guides">Show safe zone guides</string>
+    <string name="cd_export_template">Export 1080 by 1920 safe zone template</string>
+    <string name="cd_export_frame">Save marked frame image</string>
+
+    <!-- Platform names -->
+    <string name="platform_tiktok_organic_short">TT Organic</string>
+    <string name="platform_tiktok_organic_full">TikTok Organic</string>
+    <string name="platform_tiktok_ad_short">TT Paid Ad</string>
+    <string name="platform_tiktok_ad_full">TikTok Paid Ads</string>
+    <string name="platform_reels_short">IG Reels</string>
+    <string name="platform_reels_full">Instagram Reels</string>
+    <string name="platform_shorts_short">YT Shorts</string>
+    <string name="platform_shorts_full">YouTube Shorts</string>
+    <string name="platform_common_short">All Safe Box</string>
+    <string name="platform_common_full">All Platforms (Common Safe Box)</string>
+
+    <!-- Contextual 2026-2027 platform safe-zone tips -->
+    <string name="tip_tiktok_organic" formatted="false">Keep hooks &amp; captions above the bottom 26% and left of the right icon bar.</string>
+    <string name="tip_tiktok_ad">TikTok Ads reserve ~240px top, ~660px bottom CTA, and ~200px right rail.</string>
+    <string name="tip_ig_reels" formatted="false">Reels UI covers top 14% and bottom 35% (672px) — keep titles inside center.</string>
+    <string name="tip_yt_shorts">Shorts channel row and action rail frame the lower-right area; center key visuals.</string>
+    <string name="tip_common_all">Strict intersection of all 4 platforms — safe for one-edit multi-posting.</string>
+
+    <!-- Studio badges & canvas labels -->
+    <string name="badge_sample_scene">SAMPLE 9:16</string>
+    <string name="badge_image_scene">PHOTO</string>
+    <string name="badge_video_scene">VIDEO</string>
+    <string name="badge_ad_unlock">AD</string>
+    <string name="label_safe_zone_box">SAFE ZONE • %1$dx%2$dpx</string>
+    <string name="label_common_safe_zone">COMMON SAFE BOX • %1$dx%2$dpx</string>
+    <string name="label_feed_4_5">4:5 FEED</string>
+    <string name="label_grid_3_4">3:4 GRID</string>
+    <string name="label_hook_3s">3s HOOK</string>
+    <string name="label_sponsored_cta">SPONSORED CTA</string>
+    <string name="label_canvas_watermark">FRAMESAFE • %1$s • 1080x1920</string>
+    <string name="label_split_before">BEFORE</string>
+    <string name="label_split_after">AFTER</string>
+    <string name="crop_badge_combined">%1$s • %2$s</string>
+    <string name="video_timecode_format">%1$s / %2$s</string>
+
+    <!-- Controls & toggles -->
+    <string name="section_platforms">Platform Safe Zones</string>
+    <string name="toggle_ui_chrome">UI Buttons</string>
+    <string name="toggle_feed_4_5">4:5 Feed</string>
+    <string name="toggle_grid_3_4">3:4 Grid</string>
+    <string name="toggle_center_axis">Center Axis</string>
+    <string name="overlay_mode_standard">Standard</string>
+    <string name="overlay_mode_high_contrast">High Contrast</string>
+    <string name="overlay_mode_outline">Outline Only</string>
+    <string name="toggle_fit_fill">Fill 9:16</string>
+    <string name="toggle_fit_contain">Fit Inside</string>
+
+    <!-- Export actions & multi-format options -->
+    <string name="export_template_button_title">Export Template</string>
+    <string name="export_template_button_subtitle">PNG • WebP • SVG</string>
+    <string name="export_marked_frame_title">Marked Frame</string>
+    <string name="export_frame_button_subtitle">PNG • JPEG • Split</string>
+    <string name="export_sheet_template_title">Export 1080×1920 Template</string>
+    <string name="export_sheet_template_desc">Watch one short ad to save a clean transparent or vector overlay for your editor.</string>
+    <string name="export_sheet_frame_title">Save Marked Frame</string>
+    <string name="export_sheet_frame_desc">Watch one short ad to save the current 9:16 frame with active safe-zone guides.</string>
+    <string name="format_png_title">PNG (Lossless)</string>
+    <string name="format_png_template_desc">Transparent ARGB_8888 • CapCut, Canva, Premiere</string>
+    <string name="format_png_frame_desc">Full quality snapshot with guides</string>
+    <string name="format_webp_title">WebP (Compact)</string>
+    <string name="format_webp_template_desc">Transparent lightweight guide for web &amp; editors</string>
+    <string name="format_svg_title">SVG (Vector)</string>
+    <string name="format_svg_template_desc">Scalable XML layers for Figma &amp; Canva</string>
+    <string name="format_jpeg_title">JPEG (Fast Share)</string>
+    <string name="format_jpeg_frame_desc">Smaller file for WhatsApp &amp; Discord review</string>
+    <string name="export_split_title">Before / After Split</string>
+    <string name="export_split_subtitle">Clean left half vs. safe-zone right half for client approval</string>
+    <string name="export_success_title">Saved to Pictures/FrameSafe</string>
+    <string name="export_success_downloads_title">Saved to Downloads/FrameSafe</string>
+    <string name="export_share_chooser">Share FrameSafe File</string>
+
+    <!-- Rewarded ad & UMP messages -->
+    <string name="reward_dialog_common_title">Unlock Common Safe Box</string>
+    <string name="reward_dialog_common_body">Watch a short rewarded video to unlock the All Platforms Common Safe Box overlay for this entire session.</string>
+    <string name="ad_not_ready_message">Ad is not ready yet, please try again shortly</string>
+    <string name="ad_reward_not_earned">Watch the complete ad to unlock this feature.</string>
+    <string name="common_box_unlocked_toast">Common Safe Box unlocked for this session.</string>
+
+    <!-- Privacy & Settings sheet -->
+    <string name="settings_sheet_title">Privacy &amp; Studio Info</string>
+    <string name="settings_privacy_row_title">Privacy &amp; Ad Preferences</string>
+    <string name="settings_privacy_row_subtitle">Manage consent choices via Google UMP</string>
+    <string name="settings_privacy_unavailable">Privacy options are not required in your region right now.</string>
+    <string name="settings_privacy_updated">Privacy preferences updated.</string>
+    <string name="settings_privacy_error">Could not open privacy preferences right now. Please try again.</string>
+    <string name="settings_offline_title" formatted="false">100% On-Device Processing</string>
+    <string name="settings_offline_subtitle">Your videos and photos never leave this device. Uses zero-permission Android Photo Picker and MediaStore.</string>
+    <string name="settings_export_spec_title">Output Formats</string>
+    <string name="settings_export_spec_subtitle">1080×1920 PNG, WebP, SVG &amp; JPEG • Pure Kotlin, no FFmpeg</string>
+    <string name="settings_specs_2026_title">2026–2027 Safe-Zone Calibration</string>
+    <string name="settings_specs_2026_subtitle" formatted="false">TikTok Ads: 240px top / 660px bottom CTA • IG Reels: 14% top / 35% bottom • Shorts &amp; Common intersection.</string>
+
+    <!-- Resilient error handling -->
+    <string name="error_media_load">Could not load this media file. Kept your current guide stage active.</string>
+    <string name="error_video_playback">Video playback failed on this file. Try another 9:16 clip.</string>
+    <string name="error_frame_capture">Could not capture the current frame safely. Please try another timestamp or media file.</string>
+    <string name="error_export_failed">Export failed. Please check available storage and try again.</string>
+    <string name="error_share_failed">Could not open the share sheet for this file.</string>
+    <string name="platform_custom_short">Custom</string>
+    <string name="platform_custom_full">Custom Preset</string>
+    <string name="tip_custom_preset">Your custom safe-zone preset saved locally on device.</string>
+    <string name="tip_heatmap">Darker red marks overlap across more platforms — place hooks in clear space.</string>
+    <string name="first_run_tip">Tip: Switch tabs below to add draggable Hook/Caption boxes, heatmaps &amp; 2×2 audits.</string>
+    <string name="tab_platforms">Platforms</string>
+    <string name="tab_guides">Guides</string>
+    <string name="tab_placement">Layout</string>
+    <string name="tab_export">Export</string>
+    <string name="toggle_heatmap">Heatmap</string>
+    <string name="toggle_thirds_3x3">3×3 Grid</string>
+    <string name="toggle_split_5050">50/50 Split</string>
+    <string name="toggle_device_crop">20:9 Cutout</string>
+    <string name="toggle_wipe_ab">A/B Wipe</string>
+    <string name="action_new_preset">New Preset</string>
+    <string name="action_reset_boxes">Reset boxes</string>
+    <string name="action_reset_zoom">1x</string>
+    <string name="action_save">Save</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_use_time">Use %1$s</string>
+    <string name="action_step_back">-0.1s</string>
+    <string name="action_step_forward">+0.1s</string>
+    <string name="speed_half">0.5x</string>
+    <string name="speed_normal">1.0x</string>
+    <string name="label_heatmap_badge">4-PLATFORM HEATMAP</string>
+    <string name="cd_resize_box">Resize test box</string>
+    <string name="cd_wipe_slider">Drag A/B comparison slider</string>
+    <string name="cd_copy_coords">Copy coordinates to clipboard</string>
+    <string name="box_hook_chip">Hook</string>
+    <string name="box_caption_chip">Caption</string>
+    <string name="box_logo_chip">Logo</string>
+    <string name="box_hook_sample">Stop scrolling! 3s Hook</string>
+    <string name="box_caption_sample">Dynamic subtitle block</string>
+    <string name="box_logo_sample">LOGO</string>
+    <string name="collision_top_bar">Hits top bar</string>
+    <string name="collision_bottom_cta">Hits CTA banner</string>
+    <string name="collision_bottom_caption">Hits caption bar</string>
+    <string name="collision_right_rail">Hits right buttons</string>
+    <string name="collision_left_margin">Hits left margin</string>
+    <string name="collision_feed_4_5">Cut in 4:5 feed</string>
+    <string name="collision_grid_3_4">Cut in 3:4 grid</string>
+    <string name="collision_device_cutout">Hits cutout/20:9</string>
+    <string name="placement_empty_hint">Add a Hook, Caption, or Logo box to test live collisions, pixel coords &amp; contrast.</string>
+    <string name="hud_xywh_format">X:%1$d  Y:%2$d  W:%3$d  H:%4$d px</string>
+    <string name="hud_margins_format">T:%1$d  B:%2$d  L:%3$d  R:%4$d px</string>
+    <string name="coords_copied_toast">1080×1920 coordinates copied to clipboard.</string>
+    <string name="status_safe">SAFE</string>
+    <string name="status_collision">COLLISION</string>
+    <string name="wcag_ratios_badge">W %1$s:1 • B %2$s:1</string>
+    <string name="wcag_excellent_white">Great readability with white text</string>
+    <string name="wcag_excellent_black">Great readability with dark text</string>
+    <string name="wcag_shadow_tip">Add subtle shadow or stroke</string>
+    <string name="wcag_poor_warning">Low contrast — add dark backdrop</string>
+    <string name="spec_badge_ok">%1$d×%2$d</string>
+    <string name="spec_warn_ratio">Not 9:16 (%1$s) — may crop</string>
+    <string name="spec_warn_low_res">Low res %1$d×%2$d (&lt;720p)</string>
+    <string name="audit_item_916">9:16</string>
+    <string name="audit_item_collision">Safe</string>
+    <string name="audit_item_hook3s">3s Hook</string>
+    <string name="audit_item_cover">Cover</string>
+    <string name="audit_item_contrast">WCAG</string>
+    <string name="export_audit_sheet_title">2×2 Audit</string>
+    <string name="export_audit_sheet_subtitle">Client PNG</string>
+    <string name="export_batch_zip_title">All 5 Pack</string>
+    <string name="export_batch_zip_subtitle">ZIP • Batch</string>
+    <string name="audit_sheet_header">FRAMESAFE 2×2 CLIENT AUDIT</string>
+    <string name="audit_sheet_footer" formatted="false">100% On-Device Pre-Publish Report • 1080×1920 Reference</string>
+    <string name="audit_sheet_dialog_title">2×2 Client Audit Sheet</string>
+    <string name="audit_sheet_video_desc">Watch one short ad to export a 2×2 contact sheet PNG of 4 key moments for client approval.</string>
+    <string name="audit_sheet_image_desc">Watch one short ad to export a 2×2 contact sheet comparing TikTok, TikTok Ads, Reels &amp; Shorts.</string>
+    <string name="audit_slot_cover">Cover</string>
+    <string name="audit_slot_hook15">1.5s Hook</string>
+    <string name="audit_slot_main30">3.0s Core</string>
+    <string name="audit_slot_endcta">End CTA</string>
+    <string name="batch_dialog_title">All 5 Platforms Pack</string>
+    <string name="batch_dialog_desc">Watch one short ad to export all 5 transparent 1080×1920 PNG templates at once.</string>
+    <string name="batch_zip_title">Single ZIP Archive</string>
+    <string name="batch_zip_desc">5 PNGs in Downloads/FrameSafe (easy sharing)</string>
+    <string name="batch_gallery_title">Save 5 PNGs to Gallery</string>
+    <string name="batch_gallery_desc">Saves each template inside Pictures/FrameSafe</string>
+    <string name="pro_dialog_title">Unlock Pro Studio Tools</string>
+    <string name="pro_dialog_body">Watch one short rewarded video to unlock Common Safe Box, 4-Platform Heatmap, A/B Wipe Slider &amp; Custom Presets for this entire session.</string>
+    <string name="pro_unlocked_toast">Pro Studio Tools unlocked for this session.</string>
+    <string name="preset_dialog_new_title">New Custom Preset</string>
+    <string name="preset_dialog_edit_title">Edit Custom Preset</string>
+    <string name="preset_name_hint">Preset name (e.g. Client A)</string>
+    <string name="preset_margin_top">Top margin</string>
+    <string name="preset_margin_bottom">Bottom margin</string>
+    <string name="preset_margin_left">Left margin</string>
+    <string name="preset_margin_right">Right margin</string>
+    <string name="preset_saved_toast">Custom preset saved locally.</string>
+
+    <!-- FrameSafe 3.0: Personalization, Frame Editor, Living Registry & Calibration -->
+    <string name="label_safe_zone_box_pct">SAFE ZONE • %1$d%%×%2$d%%</string>
+    <string name="label_common_safe_zone_pct">COMMON SAFE BOX • %1$d%%×%2$d%%</string>
+    <string name="action_edit_frame">Edit Frame</string>
+    <string name="action_reset_override">Reset</string>
+    <string name="tip_edit_frame">Drag any border handle to fine-tune safe-zone margins live.</string>
+    <string name="settings_personalization_title">Personalization</string>
+    <string name="settings_accent_color_label">Safe-zone accent color</string>
+    <string name="settings_danger_opacity_label">Danger zone opacity</string>
+    <string name="settings_bracket_style_label">Bracket style</string>
+    <string name="bracket_style_viewfinder">Viewfinder</string>
+    <string name="bracket_style_full">Full</string>
+    <string name="bracket_style_corners">Corners</string>
+    <string name="settings_unit_display_label">Unit display</string>
+    <string name="unit_mode_px">PX</string>
+    <string name="unit_mode_pct" formatted="false">%</string>
+    <string name="settings_registry_title">Living Frame Registry &amp; Auto-Sync</string>
+    <string name="settings_registry_version">Version v%1$s</string>
+    <string name="settings_registry_version_date">Version v%1$s • Updated %2$s</string>
+    <string name="settings_auto_sync_label">Auto-sync</string>
+    <string name="action_check_ui_updates">Check for UI Updates</string>
+    <string name="action_apply_update">Apply Update</string>
+    <string name="action_calibrate_screenshots">Calibrate from 2 Screenshots</string>
+    <string name="settings_calibrate_hint">Pick 1 or 2 screenshots from the same app to detect live UI bounds locally on device.</string>
+    <string name="override_reset_toast">Safe-zone margins reset to registry defaults.</string>
+    <string name="registry_updated_toast">Registry updated. Your custom edge overrides were kept.</string>
+    <string name="calibration_applied_toast">Screenshot calibration applied to active platform.</string>
+    <string name="calibration_failed_toast">Could not read selected screenshots for calibration.</string>
+
+    <!-- FrameSafe 4.0: Device Variants, RTL Mirror, Realistic Skin, Auto-Fix & Box Text -->
+    <string name="device_variant_standard">9:16 Std</string>
+    <string name="device_variant_iphone_195_9">19.5:9 Island</string>
+    <string name="device_variant_android_20_9">20:9 Punch</string>
+    <string name="device_variant_expanded_caption">Long Caption</string>
+    <string name="device_variant_clean_mode">Clean Mode</string>
+    <string name="toggle_rtl_layout">RTL</string>
+    <string name="toggle_realistic_ui_skin">Real UI</string>
+    <string name="action_auto_fix_safe">Auto-Fix Safe</string>
+    <string name="action_edit_box_text">Edit Text</string>
+    <string name="dialog_edit_box_text_title">Edit Test Box Text</string>
+    <string name="dialog_edit_box_text_hint">Enter hook, caption, or brand text</string>
+    <string name="skin_label_creator">@creator</string>
+    <string name="skin_label_follow">Follow</string>
+    <string name="skin_label_cta">CTA</string>
+</resources>

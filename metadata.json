@@ -1,0 +1,6 @@
+{
+  "name": "FrameSafe",
+  "description": "FrameSafe 4.0 — Native Android (Kotlin & Jetpack Compose) 9:16 Safe-Zone Studio for TikTok, Instagram Reels & YouTube Shorts with live edge editor, screenshot calibrator, SRT parser, device variants, RTL flip & remote registry sync.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}

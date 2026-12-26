@@ -1,0 +1,265 @@
+<resources>
+    <string name="app_name">FrameSafe</string>
+
+    <!-- Top bar & navigation -->
+    <string name="action_pick_media">Medya Seç</string>
+    <string name="action_use_sample">Örnek</string>
+    <string name="action_share">Paylaş</string>
+    <string name="action_dismiss">Tamam</string>
+    <string name="action_cancel">İptal</string>
+    <string name="action_watch_ad">Reklam İzle</string>
+    <string name="action_watch_ad_export">İzle ve Kaydet</string>
+    <string name="action_compare_raw">Önce</string>
+    <string name="action_show_guides">Sonra</string>
+
+    <!-- Content descriptions -->
+    <string name="cd_pick_media">Galeriden 9:16 fotoğraf veya video seç</string>
+    <string name="cd_privacy_settings">Gizlilik ve reklam tercihlerini aç</string>
+    <string name="cd_sample_preview">Dahili 9:16 stüdyo örnek görseli</string>
+    <string name="cd_selected_image">Seçilen fotoğraf önizlemesi</string>
+    <string name="cd_play_video">Videoyu oynat</string>
+    <string name="cd_pause_video">Videoyu duraklat</string>
+    <string name="cd_mute_video">Sesi kapat</string>
+    <string name="cd_unmute_video">Sesi aç</string>
+    <string name="cd_jump_start">İlk kareye dön 00:00</string>
+    <string name="cd_hide_guides">Ham kareyi görmek için kılavuzları gizle</string>
+    <string name="cd_show_guides">Güvenli alan kılavuzlarını göster</string>
+    <string name="cd_export_template">1080x1920 güvenli alan şablonu dışa aktar</string>
+    <string name="cd_export_frame">İşaretli kareyi görsel olarak kaydet</string>
+
+    <!-- Platform names -->
+    <string name="platform_tiktok_organic_short">TT Organik</string>
+    <string name="platform_tiktok_organic_full">TikTok Organik</string>
+    <string name="platform_tiktok_ad_short">TT Reklam</string>
+    <string name="platform_tiktok_ad_full">TikTok Sponsorlu Reklam</string>
+    <string name="platform_reels_short">IG Reels</string>
+    <string name="platform_reels_full">Instagram Reels</string>
+    <string name="platform_shorts_short">YT Shorts</string>
+    <string name="platform_shorts_full">YouTube Shorts</string>
+    <string name="platform_common_short">Hepsi (Ortak)</string>
+    <string name="platform_common_full">Tüm Platformlar (Ortak Güvenli Kutu)</string>
+
+    <!-- Contextual 2026-2027 platform safe-zone tips -->
+    <string name="tip_tiktok_organic" formatted="false">Kanca ve altyazıları alt %26\'nın üstünde ve sağ ikon sütununun solunda tutun.</string>
+    <string name="tip_tiktok_ad">TikTok Reklam üstte ~240px, altta ~660px CTA, sağda ~200px alan kapatır.</string>
+    <string name="tip_ig_reels" formatted="false">Reels arayüzü üst %14 ve alt %35 (672px) kaplar; başlıkları merkezde tutun.</string>
+    <string name="tip_yt_shorts">Shorts kanal satırı ve aksiyon çubuğu sağ-altı kapatır; ana öğeyi ortalayın.</string>
+    <string name="tip_common_all">4 platformun en sıkı kesişimi — tek kurguyla çoklu paylaşım için güvenli alan.</string>
+
+    <!-- Studio badges & canvas labels -->
+    <string name="badge_sample_scene">ÖRNEK 9:16</string>
+    <string name="badge_image_scene">GÖRSEL</string>
+    <string name="badge_video_scene">VİDEO</string>
+    <string name="badge_ad_unlock">REKLAM</string>
+    <string name="label_safe_zone_box">GÜVENLİ ALAN • %1$dx%2$dpx</string>
+    <string name="label_common_safe_zone">ORTAK GÜVENLİ KUTU • %1$dx%2$dpx</string>
+    <string name="label_feed_4_5">4:5 AKIŞ</string>
+    <string name="label_grid_3_4">3:4 PROFİL</string>
+    <string name="label_hook_3s">3sn HOOK</string>
+    <string name="label_sponsored_cta">SPONSORLU CTA</string>
+    <string name="label_canvas_watermark">FRAMESAFE • %1$s • 1080x1920</string>
+    <string name="label_split_before">ÖNCE</string>
+    <string name="label_split_after">SONRA</string>
+    <string name="crop_badge_combined">%1$s • %2$s</string>
+    <string name="video_timecode_format">%1$s / %2$s</string>
+
+    <!-- Controls & toggles -->
+    <string name="section_platforms">Platform Güvenli Alanları</string>
+    <string name="toggle_ui_chrome">Arayüz Butonları</string>
+    <string name="toggle_feed_4_5">4:5 Akış</string>
+    <string name="toggle_grid_3_4">3:4 Grid</string>
+    <string name="toggle_center_axis">Merkez Ekseni</string>
+    <string name="overlay_mode_standard">Standart</string>
+    <string name="overlay_mode_high_contrast">Yüksek Kontrast</string>
+    <string name="overlay_mode_outline">Sadece Çizgi</string>
+    <string name="toggle_fit_fill">9:16 Doldur</string>
+    <string name="toggle_fit_contain">İçe Sığdır</string>
+
+    <!-- Export actions & multi-format options -->
+    <string name="export_template_button_title">Şablon İndir</string>
+    <string name="export_template_button_subtitle">PNG • WebP • SVG</string>
+    <string name="export_marked_frame_title">İşaretli Kare</string>
+    <string name="export_frame_button_subtitle">PNG • JPEG • Böl</string>
+    <string name="export_sheet_template_title">1080×1920 Şablon İndir</string>
+    <string name="export_sheet_template_desc">Kurgu aracınız için şeffaf veya vektörel şablonu kaydetmek üzere kısa bir reklam izleyin.</string>
+    <string name="export_sheet_frame_title">İşaretli Kareyi Kaydet</string>
+    <string name="export_sheet_frame_desc">Mevcut 9:16 kareyi aktif güvenli alan çizgileriyle kaydetmek için kısa bir reklam izleyin.</string>
+    <string name="format_png_title">PNG (Kayıpsız)</string>
+    <string name="format_png_template_desc">Şeffaf ARGB_8888 • CapCut, Canva, Premiere</string>
+    <string name="format_png_frame_desc">Kılavuzlu tam kalite kare görüntüsü</string>
+    <string name="format_webp_title">WebP (Hafif)</string>
+    <string name="format_webp_template_desc">Web ve kurgu araçları için düşük boyutlu şeffaf şablon</string>
+    <string name="format_svg_title">SVG (Vektörel)</string>
+    <string name="format_svg_template_desc">Figma ve Canva için ölçeklenebilir XML katmanı</string>
+    <string name="format_jpeg_title">JPEG (Hızlı Paylaşım)</string>
+    <string name="format_jpeg_frame_desc">WhatsApp ve Discord onayı için küçük dosya</string>
+    <string name="export_split_title">Önce / Sonra Bölünmüş</string>
+    <string name="export_split_subtitle">Müşteri onayı için solda ham kare, sağda kılavuzlu alan</string>
+    <string name="export_success_title">Pictures/FrameSafe klasörüne kaydedildi</string>
+    <string name="export_success_downloads_title">Downloads/FrameSafe klasörüne kaydedildi</string>
+    <string name="export_share_chooser">FrameSafe Dosyası Paylaş</string>
+
+    <!-- Rewarded ad & UMP messages -->
+    <string name="reward_dialog_common_title">Ortak Güvenli Kutuyu Aç</string>
+    <string name="reward_dialog_common_body">Tüm Platformlar (Ortak Güvenli Kutu) katmanını bu oturum boyunca açmak için kısa bir ödüllü video izleyin.</string>
+    <string name="ad_not_ready_message">Reklam henüz hazır değil, lütfen biraz sonra tekrar deneyin</string>
+    <string name="ad_reward_not_earned">Bu özelliği açmak için reklamı sonuna kadar izleyin.</string>
+    <string name="common_box_unlocked_toast">Ortak Güvenli Kutu bu oturum için açıldı.</string>
+
+    <!-- Privacy & Settings sheet -->
+    <string name="settings_sheet_title">Gizlilik ve Stüdyo Bilgisi</string>
+    <string name="settings_privacy_row_title">Gizlilik ve Reklam Tercihleri</string>
+    <string name="settings_privacy_row_subtitle">Google UMP üzerinden rıza tercihlerini yönetin</string>
+    <string name="settings_privacy_unavailable">Bölgenizde şu an ek gizlilik formu gerekmiyor.</string>
+    <string name="settings_privacy_updated">Gizlilik tercihleri güncellendi.</string>
+    <string name="settings_privacy_error">Gizlilik tercihleri şu an açılamadı. Lütfen tekrar deneyin.</string>
+    <string name="settings_offline_title" formatted="false">%100 Cihaz İçi İşleme</string>
+    <string name="settings_offline_subtitle">Video ve görselleriniz cihazınızdan çıkmaz. İzinsiz Android Photo Picker ve MediaStore kullanılır.</string>
+    <string name="settings_export_spec_title">Çıktı Formatları</string>
+    <string name="settings_export_spec_subtitle">1080×1920 PNG, WebP, SVG ve JPEG • Saf Kotlin, FFmpeg yok</string>
+    <string name="settings_specs_2026_title">2026–2027 Güvenli Alan Kalibrasyonu</string>
+    <string name="settings_specs_2026_subtitle" formatted="false">TikTok Reklam: 240px üst / 660px alt CTA • IG Reels: %14 üst / %35 alt • Shorts ve Ortak kesişim.</string>
+
+    <!-- Resilient error handling -->
+    <string name="error_media_load">Bu medya dosyası yüklenemedi. Mevcut kılavuz sahnesi korundu.</string>
+    <string name="error_video_playback">Bu video dosyası oynatılamadı. Başka bir 9:16 klip deneyin.</string>
+    <string name="error_frame_capture">Mevcut video karesi güvenle yakalanamadı. Farklı bir saniye veya dosya deneyin.</string>
+    <string name="error_export_failed">Dışa aktarma başarısız oldu. Depolama alanını kontrol edip tekrar deneyin.</string>
+    <string name="error_share_failed">Bu dosya için paylaşım menüsü açılamadı.</string>
+    <string name="platform_custom_short">Özel</string>
+    <string name="platform_custom_full">Özel Preset</string>
+    <string name="tip_custom_preset">Cihazınızda yerel olarak saklanan özel güvenli alan şablonunuz.</string>
+    <string name="tip_heatmap">Koyu kırmızı alanlar daha fazla platformda çakışır — yazıyı açık alana koyun.</string>
+    <string name="first_run_tip">İpucu: Aşağıdaki sekmelerden Hook/Altyazı kutusu, Isı Haritası ve 2×2 Rapor açabilirsiniz.</string>
+    <string name="tab_platforms">Platform</string>
+    <string name="tab_guides">Kılavuz</string>
+    <string name="tab_placement">Yerleşim</string>
+    <string name="tab_export">Aktar</string>
+    <string name="toggle_heatmap">Isı Haritası</string>
+    <string name="toggle_thirds_3x3">3×3 Izgara</string>
+    <string name="toggle_split_5050">50/50 Böl</string>
+    <string name="toggle_device_crop">20:9 Çentik</string>
+    <string name="toggle_wipe_ab">A/B Perde</string>
+    <string name="action_new_preset">Yeni Preset</string>
+    <string name="action_reset_boxes">Kutuları sıfırla</string>
+    <string name="action_reset_zoom">1x</string>
+    <string name="action_save">Kaydet</string>
+    <string name="action_delete">Sil</string>
+    <string name="action_use_time">%1$s al</string>
+    <string name="action_step_back">-0.1sn</string>
+    <string name="action_step_forward">+0.1sn</string>
+    <string name="speed_half">0.5x</string>
+    <string name="speed_normal">1.0x</string>
+    <string name="label_heatmap_badge">4 PLATFORM ISI HARİTASI</string>
+    <string name="cd_resize_box">Test kutusunu boyutlandır</string>
+    <string name="cd_wipe_slider">A/B karşılaştırma perdesini kaydır</string>
+    <string name="cd_copy_coords">Koordinatları panoya kopyala</string>
+    <string name="box_hook_chip">Hook</string>
+    <string name="box_caption_chip">Altyazı</string>
+    <string name="box_logo_chip">Logo</string>
+    <string name="box_hook_sample">Kaydırmayı durdur! 3sn Hook</string>
+    <string name="box_caption_sample">Dinamik altyazı bloğu</string>
+    <string name="box_logo_sample">LOGO</string>
+    <string name="collision_top_bar">Üst barla çakışıyor</string>
+    <string name="collision_bottom_cta">CTA şeridiyle çakışıyor</string>
+    <string name="collision_bottom_caption">Alt açıklamayla çakışıyor</string>
+    <string name="collision_right_rail">Sağ butonlarla çakışıyor</string>
+    <string name="collision_left_margin">Sol kenarla çakışıyor</string>
+    <string name="collision_feed_4_5">4:5 akışta kesilir</string>
+    <string name="collision_grid_3_4">3:4 profilde kesilir</string>
+    <string name="collision_device_cutout">Çentik/20:9 kırpma</string>
+    <string name="placement_empty_hint">Canlı çakışma, piksel koordinatı ve kontrast için Hook, Altyazı veya Logo kutusu ekleyin.</string>
+    <string name="hud_xywh_format">X:%1$d  Y:%2$d  W:%3$d  H:%4$d px</string>
+    <string name="hud_margins_format">Ü:%1$d  A:%2$d  S:%3$d  D:%4$d px</string>
+    <string name="coords_copied_toast">1080×1920 koordinatları panoya kopyalandı.</string>
+    <string name="status_safe">GÜVENLİ</string>
+    <string name="status_collision">ÇAKIŞMA</string>
+    <string name="wcag_ratios_badge">B %1$s:1 • S %2$s:1</string>
+    <string name="wcag_excellent_white">Beyaz metinle çok net okunur</string>
+    <string name="wcag_excellent_black">Koyu metinle çok net okunur</string>
+    <string name="wcag_shadow_tip">Hafif gölge veya kenarlık ekleyin</string>
+    <string name="wcag_poor_warning">Düşük kontrast — koyu arka plan ekleyin</string>
+    <string name="spec_badge_ok">%1$d×%2$d</string>
+    <string name="spec_warn_ratio">9:16 değil (%1$s) — kırpılabilir</string>
+    <string name="spec_warn_low_res">Düşük çözünürlük %1$d×%2$d (&lt;720p)</string>
+    <string name="audit_item_916">9:16</string>
+    <string name="audit_item_collision">Güvenli</string>
+    <string name="audit_item_hook3s">3sn Hook</string>
+    <string name="audit_item_cover">Kapak</string>
+    <string name="audit_item_contrast">WCAG</string>
+    <string name="export_audit_sheet_title">2×2 Rapor</string>
+    <string name="export_audit_sheet_subtitle">Müşteri PNG</string>
+    <string name="export_batch_zip_title">5\'li Paket</string>
+    <string name="export_batch_zip_subtitle">ZIP • Toplu</string>
+    <string name="audit_sheet_header">FRAMESAFE 2×2 MÜŞTERİ RAPORU</string>
+    <string name="audit_sheet_footer" formatted="false">%100 Cihaz İçi Yayın Öncesi Rapor • 1080×1920 Referans</string>
+    <string name="audit_sheet_dialog_title">2×2 Müşteri Onay Raporu</string>
+    <string name="audit_sheet_video_desc">Müşteri onayı için 4 kritik anın 2×2 PNG denetim panosunu kaydetmek üzere kısa bir reklam izleyin.</string>
+    <string name="audit_sheet_image_desc">TikTok, TikTok Reklam, Reels ve Shorts\'u tek 2×2 PNG\'de kıyaslamak için kısa bir reklam izleyin.</string>
+    <string name="audit_slot_cover">Kapak</string>
+    <string name="audit_slot_hook15">1.5sn Kanca</string>
+    <string name="audit_slot_main30">3.0sn Mesaj</string>
+    <string name="audit_slot_endcta">Son CTA</string>
+    <string name="batch_dialog_title">5 Platform Şablon Paketi</string>
+    <string name="batch_dialog_desc">5 şeffaf 1080×1920 PNG şablonunu tek seferde indirmek için kısa bir reklam izleyin.</string>
+    <string name="batch_zip_title">Tek ZIP Paketi</string>
+    <string name="batch_zip_desc">Downloads/FrameSafe içinde 5 PNG (kolay paylaşım)</string>
+    <string name="batch_gallery_title">Galeriye 5 PNG Kaydet</string>
+    <string name="batch_gallery_desc">Her şablonu Pictures/FrameSafe klasörüne kaydeder</string>
+    <string name="pro_dialog_title">Pro Stüdyo Araçlarını Aç</string>
+    <string name="pro_dialog_body">Tek bir kısa reklamla Ortak Güvenli Kutu, 4 Platform Isı Haritası, A/B Perde ve Özel Presetler bu oturum boyunca açılır.</string>
+    <string name="pro_unlocked_toast">Pro Stüdyo Araçları bu oturum için açıldı.</string>
+    <string name="preset_dialog_new_title">Yeni Özel Preset</string>
+    <string name="preset_dialog_edit_title">Preset Düzenle</string>
+    <string name="preset_name_hint">Preset adı (örn. Müşteri A)</string>
+    <string name="preset_margin_top">Üst boşluk</string>
+    <string name="preset_margin_bottom">Alt boşluk</string>
+    <string name="preset_margin_left">Sol boşluk</string>
+    <string name="preset_margin_right">Sağ boşluk</string>
+    <string name="preset_saved_toast">Özel preset cihaza kaydedildi.</string>
+
+    <!-- FrameSafe 3.0: Personalization, Frame Editor, Living Registry & Calibration -->
+    <string name="label_safe_zone_box_pct">GÜVENLİ ALAN • %1$d%%×%2$d%%</string>
+    <string name="label_common_safe_zone_pct">ORTAK GÜVENLİ KUTU • %1$d%%×%2$d%%</string>
+    <string name="action_edit_frame">Çerçeve Düzenle</string>
+    <string name="action_reset_override">Sıfırla</string>
+    <string name="tip_edit_frame">Güvenli alan kenarlarını canlı ayarlamak için kenar tutamaçlarını sürükleyin.</string>
+    <string name="settings_personalization_title">Kişiselleştirme</string>
+    <string name="settings_accent_color_label">Güvenli alan vurgu rengi</string>
+    <string name="settings_danger_opacity_label">Tehlike alanı opaklığı</string>
+    <string name="settings_bracket_style_label">Köşe çizgi stili</string>
+    <string name="bracket_style_viewfinder">Vizör</string>
+    <string name="bracket_style_full">Tam Kutu</string>
+    <string name="bracket_style_corners">Köşeler</string>
+    <string name="settings_unit_display_label">Birim gösterimi</string>
+    <string name="unit_mode_px">PX</string>
+    <string name="unit_mode_pct" formatted="false">%</string>
+    <string name="settings_registry_title">Canlı Çerçeve Kaydı ve Oto-Senk</string>
+    <string name="settings_registry_version">Sürüm v%1$s</string>
+    <string name="settings_registry_version_date">Sürüm v%1$s • %2$s</string>
+    <string name="settings_auto_sync_label">Oto-senk</string>
+    <string name="action_check_ui_updates">Arayüz Güncellemelerini Kontrol Et</string>
+    <string name="action_apply_update">Güncellemeyi Uygula</string>
+    <string name="action_calibrate_screenshots">2 Ekran Görüntüsünden Kalibre Et</string>
+    <string name="settings_calibrate_hint">Canlı arayüz sınırlarını cihaz içinde bulmak için aynı uygulamadan 1 veya 2 ekran görüntüsü seçin.</string>
+    <string name="override_reset_toast">Güvenli alan kenarları varsayılana sıfırlandı.</string>
+    <string name="registry_updated_toast">Kayıt güncellendi. Özel kenar ayarlarınız korundu.</string>
+    <string name="calibration_applied_toast">Ekran görüntüsü kalibrasyonu aktif platforma uygulandı.</string>
+    <string name="calibration_failed_toast">Kalibrasyon için seçilen ekran görüntüleri okunamadı.</string>
+
+    <!-- FrameSafe 4.0: Device Variants, RTL Mirror, Realistic Skin, Auto-Fix & Box Text -->
+    <string name="device_variant_standard">9:16 Std</string>
+    <string name="device_variant_iphone_195_9">19.5:9 Ada</string>
+    <string name="device_variant_android_20_9">20:9 Delik</string>
+    <string name="device_variant_expanded_caption">Uzun Açıklama</string>
+    <string name="device_variant_clean_mode">Temiz Mod</string>
+    <string name="toggle_rtl_layout">RTL</string>
+    <string name="toggle_realistic_ui_skin">Gerçek Arayüz</string>
+    <string name="action_auto_fix_safe">Otomatik Düzelt</string>
+    <string name="action_edit_box_text">Metni Düzenle</string>
+    <string name="dialog_edit_box_text_title">Test Kutusu Metnini Düzenle</string>
+    <string name="dialog_edit_box_text_hint">Hook, altyazı veya marka metni girin</string>
+    <string name="skin_label_creator">@icerik</string>
+    <string name="skin_label_follow">Takip Et</string>
+    <string name="skin_label_cta">CTA</string>
+</resources>
